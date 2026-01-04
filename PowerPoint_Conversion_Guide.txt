@@ -1,0 +1,29 @@
+HOW TO CONVERT THIS TO POWERPOINT:
+
+Method 1: Print to PDF, then import to PowerPoint
+1. Press Ctrl+P (or Cmd+P on Mac) to open print dialog
+2. Select "Save as PDF" as the printer
+3. Set layout to "Landscape"
+4. Save the PDF
+5. Open PowerPoint → File → Open → Select the PDF
+6. PowerPoint will convert each page to a slide
+
+Method 2: Copy slides manually
+1. Navigate through each slide using arrow keys or buttons
+2. Take screenshots of each slide (Windows: Win+Shift+S, Mac: Cmd+Shift+4)
+3. Insert screenshots into PowerPoint slides
+4. Add animations and transitions as needed
+
+Method 3: Use browser extension (Recommended)
+1. Search for "HTML to PPT converter" browser extensions
+2. Install a trusted extension
+3. Use the extension to convert this page directly
+
+Tips:
+- The presentation has 20 slides total
+- Use arrow keys (← →) to navigate
+- Each slide is 960x540 pixels (16:9 aspect ratio)
+- Colors: Primary: #667eea, Secondary: #764ba2
+- Font: Segoe UI
+
+Note: Remember to add your name and registration number on slide 1!
